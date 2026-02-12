@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Arayata-Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛒</span>
+                <span class="logo-text">Arayata-Store</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartToggle">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Get In Touch 💌</h1>
+            <p class="page-subtitle">We'd love to hear from you!</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2 class="form-title">Send Us a Message ✉️</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="juan@example.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number (Optional)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+63 912 345 6789">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Choose a topic...</option>
+                                <option value="inquiry">General Inquiry</option>
+                                <option value="order">Order Support</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="partnership">Partnership</option>
+                            </select>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message 📤</button>
+                    </form>
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✅</div>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for contacting us. We'll get back to you within 24 hours.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-container">
+                    <h2 class="info-title">Contact Information 📞</h2>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">📍</div>
+                            <h4>Our Address</h4>
+                            <p>Purok tambiling,Brgy Central<br>Mati City, Davao Oriental<br>Philippines 8200</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">📞</div>
+                            <h4>Phone Numbers</h4>
+                            <p>Mobile: 09487101519<br>Landline: (085) 123-4567<br>Mon-Sat: 7:00 AM - 7:00 PM</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">✉️</div>
+                            <h4>Email Us</h4>
+                            <p>General: hello@arayata-store.com<br>Support: support@arayata-store.com<br>Orders: orders@arayata-store.com</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">🌐</div>
+                            <h4>Follow Us</h4>
+                            <div class="social-links-contact">
+                                <a href="#" class="social-btn">📘 Facebook</a>
+                                <a href="#" class="social-btn">📷 Instagram</a>
+                                <a href="#" class="social-btn">🐦 Twitter</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Business Hours -->
+                    <div class="business-hours">
+                        <h4>🕐 Business Hours</h4>
+                        <div class="hours-list">
+                            <div class="hours-row">
+                                <span>Monday - Friday</span>
+                                <span>7:00 AM - 7:00 PM</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Saturday</span>
+                                <span>7:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="hours-row">
+                                <span>Sunday</span>
+                                <span>Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Visit Our Store 📍</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-icon">🗺️</div>
+                    <p>123 Fresh Street, Barangay Liberty<br>Butuan City, Agusan del Norte, Philippines</p>
+                    <a href="https://maps.app.goo.gl/tqnnFmey7H8JgW3h8" target="_blank" class="btn btn-secondary">Open in Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions 💡</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>🚚 Do you offer delivery?</h4>
+                    <p>Yes! We offer same-day delivery within Butuan City and surrounding areas. Order before 12 PM for same-day delivery.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>💳 What payment methods do you accept?</h4>
+                    <p>We accept cash on delivery, GCash, PayMaya, bank transfers, and major credit/debit cards.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>📦 What's the minimum order?</h4>
+                    <p>Our minimum order for delivery is ₱300. No minimum for store pickup!</p>
+                </div>
+                <div class="faq-item">
+                    <h4>🔄 Can I return or exchange items?</h4>
+                    <p>Yes! If you're not satisfied with the freshness or quality, contact us within 24 hours for a replacement or refund.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>⏰ When do you deliver?</h4>
+                    <p>Deliveries are made Monday to Saturday, 8 AM to 6 PM. Choose your preferred time slot at checkout.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>🌱 Are your products organic?</h4>
+                    <p>We offer both organic and conventional products. Look for the "Organic" label on product pages.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Shopping Cart</h3>
+            <button class="close-cart" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <div class="empty-icon">🛍️</div>
+                <p>Your cart is empty</p>
+                <a href="products.html" class="btn btn-primary">Start Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount" id="totalAmount">₱0.00</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Checkout 🎉</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🛒</span>
+                        <span class="logo-text">Arayata-Store</span>
+                    </div>
+                    <p class="footer-desc">Your trusted fresh market online. Quality products delivered with care.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📧</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Vegetables</a></li>
+                        <li><a href="products.html">Fish & Seafood</a></li>
+                        <li><a href="products.html">Meat</a></li>
+                        <li><a href="products.html">Grocery Items</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li>📍 Mati City, Philippines</li>
+                        <li>📞 +6309487101519</li>
+                        <li>✉️ Arayatachabby5@gmail.com</li>
+                        <li>🕐 Mon-Sat: 7AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Arayata-Store. Made with 💚 in the Philippines</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
